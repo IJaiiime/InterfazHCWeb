@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "titulo": "Java desde 0 1",
+    "autor": "D.R.A.",
+    "categoria": "Programación",
+    "lenguaje": "Java",
+    "descripcion": "Aprender Java de manera fácil.",
+    "portada": "../data/portadas/java.png",
+    "archivo": "../data/libros/java.pdf",
+    "etiquetas": ["Java", "POO"],
+    "valoraciones": [],
+    "comentarios": []
+  },
+  {
+    "id": 2,
+    "titulo": "Python desde 0 1",
+    "autor": "D.R.A.",
+    "categoria": "Programación",
+    "lenguaje": "Python",
+    "descripcion": "Aprender Java de manera fácil.",
+    "portada": "../data/portadas/python.png",
+    "archivo": "../data/libros/python.pdf",
+    "etiquetas": ["Python", "AI"],
+    "valoraciones": [],
+    "comentarios": []
+  }
+]

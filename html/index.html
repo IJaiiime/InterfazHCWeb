@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biblioteca Digital</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <header>
+    <h1>Biblioteca Digital</h1>
+    <nav>
+      <a href="#" id="cuenta-link">Cuenta</a>
+      <a href="#" id="solicitar-libro-link">Solicitar Libro</a>
+      <button id="modo-oscuro-toggle">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="buscador">
+      <input type="text" id="busqueda" placeholder="Buscar libros...">
+      <select id="filtro-categoria">
+        <option value="">Todas las categorías</option>
+      </select>
+      <select id="filtro-lenguaje">
+        <option value="">Todos los lenguajes</option>
+      </select>
+      <input type="text" id="filtro-etiquetas" placeholder="Etiquetas (separadas por coma)">
+      <button id="btn-buscar">Buscar</button>
+    </section>
+
+    <section id="libros">
+        <div class="libro" data-id="1" style="cursor:pointer;">
+        <div class="libro-portada">
+            <img src="/data/portadas/java.png" alt="Portada del libro Java">
+        </div>
+        <div class="libro-info">
+            <h3 class="libro-titulo">Aprende Java desde 0</h3>
+            <div class="libro-detalles">Autor: D.R.A. · Programación · Java</div>
+            <div class="libro-descripcion">Aprender Java de manera fácil.</div>
+            <div class="libro-archivo">
+            <a href="#" class="btn-ver-mas" data-id="1" data-titulo="Java desde 0 1" data-autor="D.R.A." data-categoria="Programación" data-lenguaje="Java" data-descripcion="Aprender Java de manera fácil." data-portada="/data/portadas/java.png" data-archivo="/data/libros/java.pdf">Ver más</a>
+            </div>
+            <div class="libro-valoraciones"></div>
+            <div class="libro-etiquetas">
+            <span>Java</span>
+            <span>POO</span>
+            </div>
+            <div class="libro-puntuacion" data-id="1" style="margin-top:0.7em;color:#ffd700;font-weight:600;font-size:1.08em;">Puntuación: <span class="porcentaje-puntuacion" data-id="1">0%</span></div>
+            </div>
+        </div>
+
+        <div class="libro" data-id="2" style="cursor:pointer;">
+        <div class="libro-portada">
+            <img src="/data/portadas/python.png" alt="Portada del libro Python">
+        </div>
+        <div class="libro-info">
+            <h3 class="libro-titulo">Aprende Python desde 0</h3>
+            <div class="libro-detalles">Autor: D.R.A. · Programación · Python</div>
+            <div class="libro-descripcion">Aprender Python de manera fácil.</div>
+            <div class="libro-archivo">
+            <a href="#" class="btn-ver-mas" data-id="2" data-titulo="Python desde 0 1" data-autor="D.R.A." data-categoria="Programación" data-lenguaje="Python" data-descripcion="Aprender Python de manera fácil." data-portada="/data/portadas/python.png" data-archivo="/data/libros/python.pdf">Ver más</a>
+
+    <div id="modal-libro" class="modal oculto">
+      <div class="modal-contenido" id="modal-libro-contenido">
+        <span class="cerrar-modal" id="cerrar-modal-libro">&times;</span>
+      </div>
+    </div>
+            </div>
+            <div class="libro-valoraciones"></div>
+            <div class="libro-etiquetas">
+            <span>Python</span>
+            <span>AI</span>
+            </div>
+            <div class="libro-puntuacion" data-id="2" style="margin-top:0.7em;color:#ffd700;font-weight:600;font-size:1.08em;">Puntuación: <span class="porcentaje-puntuacion" data-id="2">0%</span></div>
+            </div>
+        </div>
+    </section>
+</main>
+
+    <footer>
+    &copy; 2025 Biblioteca Digital de Programación
+    </footer>
+
+    <div id="modal-cuenta" class="modal oculto">
+    <div class="modal-contenido">
+        <span class="cerrar-modal" id="cerrar-modal-cuenta">&times;</span>
+        <h2>Cuenta</h2>
+        <div id="form-login-registro"></div>
+    </div>
+</div>
+
+
+<div id="modal-solicitud" class="modal oculto">
+    <div class="modal-contenido">
+        <span class="cerrar-modal" id="cerrar-modal-solicitud">&times;</span>
+        <h2>Solicitar Libro</h2>
+        <input type="text" id="titulo-solicitud" placeholder="Título del libro" />
+        <input type="text" id="detalles-solicitud" placeholder="Detalles / Autor / Fuente" />
+        <button id="btn-enviar-solicitud">Enviar solicitud</button>
+        <button id="btn-ver-solicitudes" style="margin-top:0.5em; background:#4e8cff; color:#fff; border:none; border-radius:8px; padding:0.6em 1em; font-weight:600; cursor:pointer;">Ver solicitudes</button>
+        <p id="mensaje-solicitud"></p>
+        <div id="lista-solicitudes" style="display:none; margin-top:1em; max-height:180px; overflow-y:auto; background:#181c24; border-radius:10px; padding:0.7em 1em; color:#e6e9ef; font-size:0.98em;"></div>
+    </div>
+</div>
+
+    <script src="../js/auth.js"></script>
+    <script src="../js/solicitud.js"></script>
+    <script src="../js/modoOscuro.js"></script>
+    <script src="../js/busqueda.js"></script>
+    <script src="../js/libros.js"></script>
+    <script src="../js/comentarios.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Detalle del Libro</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/libro.css" />
+</head>
+<body>
+  <button id="btn-volver" class="btn-fab" title="Regresar">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4e8cff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="11" fill="#fff"/><polyline points="13 17 8 12 13 7"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+  </button>
+  <div class="detalle-libro" id="detalle-libro">
+
+  </div>
+  <script src="../js/detalleLibro.js"></script>
+  <script>
+    document.getElementById('btn-volver').onclick = () => { window.close(); };
+    // Dark mode automático según preferencia del sistema
+    if(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      document.body.classList.add('modo-oscuro');
+    }
+  </script>
+</body>
+</html>
